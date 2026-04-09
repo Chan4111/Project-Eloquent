@@ -1,0 +1,40 @@
+[
+    {
+        "name" : "chandan Thakur",
+        "email": "chandan@gmail.com",
+        "age":24,
+        "city": "delhi"
+    },
+    {
+        "name" : "Mohit Thakur",
+        "email": "mohit@gmail.com",
+        "age":22,
+        "city": "mumbai"
+
+    },
+    {
+        "name" : "Ram Thakur",
+        "email": "ram@gmail.com",
+        "age":25,
+        "city": "kolkata"
+    },
+     {
+        "name" : "Kunal Thakur",
+        "email": "kunal@gmail.com",
+        "age":24,
+        "city": "patna"
+    },
+    {
+        "name" : "shyam Thakur",
+        "email": "shyam@gmail.com",
+        "age":22,
+        "city": "delhi"
+
+    },
+    {
+        "name" : "Mohan Thakur",
+        "email": "mohan@gmail.com",
+        "age":25,
+        "city": "patna"
+    }
+]
